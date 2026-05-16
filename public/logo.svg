@@ -1,0 +1,25 @@
+<svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+  <!-- Top left - Navy parallelogram -->
+  <polygon points="20,20 50,20 65,50 35,50" fill="#001F3F"/>
+  
+  <!-- Top center - Gold parallelogram -->
+  <polygon points="55,20 85,20 100,50 70,50" fill="#C9A961"/>
+  
+  <!-- Top right - Gold parallelogram -->
+  <polygon points="90,20 120,20 135,50 105,50" fill="#D4AF37"/>
+  
+  <!-- Middle left - Navy parallelogram -->
+  <polygon points="30,50 60,50 75,80 45,80" fill="#003D7A"/>
+  
+  <!-- Middle center - Navy parallelogram -->
+  <polygon points="65,50 95,50 110,80 80,80" fill="#001F3F"/>
+  
+  <!-- Middle right - Navy parallelogram -->
+  <polygon points="100,50 130,50 145,80 115,80" fill="#003D7A"/>
+  
+  <!-- Bottom left - Navy parallelogram -->
+  <polygon points="40,80 70,80 85,110 55,110" fill="#001F3F"/>
+  
+  <!-- Bottom center - Navy parallelogram -->
+  <polygon points="75,80 105,80 120,110 90,110" fill="#003D7A"/>
+</svg>
